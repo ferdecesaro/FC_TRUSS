@@ -1,0 +1,7 @@
+c:\Users\Avell\Dropbox\FC Treinamentos\Backup\API\FC_Truss_Creator\obj\Debug\net48\InspectDll.csproj.AssemblyReference.cache
+c:\Users\Avell\Dropbox\FC Treinamentos\Backup\API\FC_Truss_Creator\obj\Debug\net48\InspectDll.csproj.SuggestedBindingRedirects.cache
+c:\Users\Avell\Dropbox\FC Treinamentos\Backup\API\FC_Truss_Creator\obj\Debug\net48\InspectDll.exe.config
+c:\Users\Avell\Dropbox\FC Treinamentos\Backup\API\FC_Truss_Creator\obj\Debug\net48\InspectDll.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Avell\Dropbox\FC Treinamentos\Backup\API\FC_Truss_Creator\obj\Debug\net48\InspectDll.AssemblyInfoInputs.cache
+c:\Users\Avell\Dropbox\FC Treinamentos\Backup\API\FC_Truss_Creator\obj\Debug\net48\InspectDll.AssemblyInfo.cs
+c:\Users\Avell\Dropbox\FC Treinamentos\Backup\API\FC_Truss_Creator\obj\Debug\net48\InspectDll.csproj.CoreCompileInputs.cache

@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "restore": {
+    "c:\\Users\\Avell\\Dropbox\\FC Treinamentos\\Backup\\API\\FC_Truss_Creator\\FC_Truss_Creator.csproj": {}
+  },
+  "projects": {
+    "c:\\Users\\Avell\\Dropbox\\FC Treinamentos\\Backup\\API\\FC_Truss_Creator\\FC_Truss_Creator.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "c:\\Users\\Avell\\Dropbox\\FC Treinamentos\\Backup\\API\\FC_Truss_Creator\\FC_Truss_Creator.csproj",
+        "projectName": "FC_Truss_Creator",
+        "projectPath": "c:\\Users\\Avell\\Dropbox\\FC Treinamentos\\Backup\\API\\FC_Truss_Creator\\FC_Truss_Creator.csproj",
+        "packagesPath": "C:\\Users\\Avell\\.nuget\\packages\\",
+        "outputPath": "c:\\Users\\Avell\\Dropbox\\FC Treinamentos\\Backup\\API\\FC_Truss_Creator\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Avell\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )"
+            },
+            "System.Management": {
+              "target": "Package",
+              "version": "[10.0.2, )"
+            },
+            "Tekla.Structures": {
+              "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[2021.0.0, )"
+            },
+            "Tekla.Structures.Catalogs": {
+              "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[2021.0.0, )"
+            },
+            "Tekla.Structures.Datatype": {
+              "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[2021.0.0, )"
+            },
+            "Tekla.Structures.Dialog": {
+              "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[2021.0.0, )"
+            },
+            "Tekla.Structures.Model": {
+              "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[2021.0.0, )"
+            },
+            "supabase-csharp": {
+              "target": "Package",
+              "version": "[0.16.2, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400\\RuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win7-x64": {
+          "#import": []
+        }
+      }
+    }
+  }
+}
